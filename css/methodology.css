@@ -1,0 +1,84 @@
+  a.anchor {
+      display: block;
+      position: relative;
+      top: -50px;
+      visibility: hidden;
+  }
+
+  footer {
+    width: 80%;
+    left: 20%;
+  }
+  @media(max-width: 1000px){
+      footer {
+        width: 70%;
+        left: 30%;
+      }
+  }
+
+  .property-container {
+    position: relative;
+    width: 80%;
+    left: 20%;
+    margin-top: 20px;
+    padding-left: 30px;
+  }
+  @media(max-width: 1000px){
+    .property-container {
+      width: 70%;
+      left: 30%;
+    }
+  }
+
+
+  .sidebar {
+    position: fixed;
+    top: 50px;
+    left: 0px;
+    width: 20%;
+    height: calc( 100% - 50px );
+    overflow-y: scroll;
+    overflow-x: hidden;
+    background-color: #383838;
+
+    box-shadow: 0 6px 6px rgba(0,0,0,.35);
+  }
+
+  @media(max-width: 1000px){
+    .sidebar{
+      width: 30%;
+    }
+  }
+
+  .sidebar .checkbox {
+    width: 100%;
+    height: 50px;
+    padding: 20px;
+    color: #ffffff;
+    border-bottom: 1px solid #5a5959;
+    text-decoration: none;
+
+    display: flex;
+    align-items: center;
+  }
+
+  .sidebar .checkbox:hover {
+    background-color: #c74d4d;
+    cursor: pointer;
+  }
+
+  .sidebar .checkbox p {
+    margin: 0px;
+    flex: 1;
+  }
+
+
+  .sidebar::-webkit-scrollbar {
+    width: 4px;
+  }
+  .sidebar::-webkit-scrollbar-track {
+    background-color: #c74d4d;
+  }
+  .sidebar::-webkit-scrollbar-thumb {
+      background-color: #811111;
+  }

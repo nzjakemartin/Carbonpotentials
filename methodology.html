@@ -1,0 +1,181 @@
+<!doctype html>
+<html>
+  <head>
+
+    <title> Methodology - Interatomic Models of Carbon </title>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script>
+        window.Laravel = {"csrfToken":""}    </script>
+
+
+    <link rel="stylesheet" type="text/css" href="css/all.css">
+    <link rel="stylesheet" type="text/css" href="css/methodology.css">
+
+  </head>
+  <body>
+
+
+    <header>
+
+      <span class="nav container">
+
+        <a href="index.html" class="nav">
+          <img src="img/logo.png" height="100%" />
+          <span class="heading">
+            <h1>Carbon Potentials</h1>
+          </span>
+        </a>
+
+        <span class="spacer"></span>
+        <span class="menu">
+          <a href="compare.html">Compare</a>
+          <a href="potentials.html">Potentials</a>
+          <a href="methodology.html">Methodology</a>
+        </span>
+
+      </span>
+
+      
+    </header>
+
+
+    <section id="app" class="content-wrapper">
+
+      
+
+
+  <section class="container div-center">
+
+      <div class="sidebar">
+
+                  <a href="#1" class="checkbox">
+            <p> Amorphous Carbon </p>
+          </a>
+                  <a href="#2" class="checkbox">
+            <p> Graphitization of Amorphous Carbons </p>
+          </a>
+                  <a href="#5" class="checkbox">
+            <p> Crystalline Properties </p>
+          </a>
+                  <a href="#9" class="checkbox">
+            <p> Computational Cost </p>
+          </a>
+                  <a href="#11" class="checkbox">
+            <p> Young&#039;s modulus </p>
+          </a>
+        
+      </div>
+
+
+      <div class="property-container">
+
+                        <a class="anchor" id="1"></a>
+              <h3>Amorphous Carbon:</h3>
+               For each potential, four MD simulations with densities of 1.5, 2.0, 2.5 and 3.0 g/cc are performed in an NVT ensemble. The same general protocol is applied to all simulations and involves three steps: (i) the creation and equilibration of the liquid, (iii) the quenching of the liquid to produce an amorphous solid and (iii) the annealing of the amorphous solid to induce graphitization. An example of the temperature profile throughout this protocol is shown in Fig. 1. Note that the values of Tliquid and Tanneal are specific to the combination of the potential and density as discussed below. <br />
+The liquid is created starting from a slightly randomized simple cubic lattice at the desired density. A supercell of 32 32 32 carbon atoms (i.e. 32,768 atoms) is used, and the initial temperature is 100 K. This structure is highly unstable and immediately collapses and melts, leading to a rapid increase in temperature. For the Tersoff, REBO and EDIP potentials the initial stage of melting is followed in the NVE ensemble, and after 0.25 ps a thermostat is activated to equilibrate the liquid at the desired temperature Tliquid. For ReaxFF, LCBOP-I and COMB3, the thermostat is applied from the beginning as otherwise the temperature becomes too high and the simulation becomes numerically unstable. To ensure the liquid is highly diffusive, the value of Tliquid (see Table 2) is chosen such that the mean-squared-displacement (MSD) increases linearly with time. A value of 6000 K is sufficient for REBO-II, EDIP, ReaxFF and COMB3, but a higher temperature of 8000 K is required for Tersoff and LCBOP-I. These high temperature are not surprising, as the melting point of the Tersoff potential is approximately 1700 K higher than the experimental value [5], and similar values in the range of 5500e6000 K were reported for the LCBOP family [42]. The liquid is maintained at the chosen temperature Tliquid until the potential energy equilibrates. In all cases the liquid is equilibrated for 5 ps, except in the case of LCBOP-I which requires an equili- bration of 15 ps.
+              <br />
+              <br />
+                        <a class="anchor" id="2"></a>
+              <h3>Graphitization of Amorphous Carbons:</h3>
+               
+              <br />
+              <br />
+                        <a class="anchor" id="5"></a>
+              <h3>Crystalline Properties:</h3>
+               
+              <br />
+              <br />
+                        <a class="anchor" id="9"></a>
+              <h3>Computational Cost:</h3>
+               
+              <br />
+              <br />
+                        <a class="anchor" id="11"></a>
+              <h3>Young&#039;s modulus:</h3>
+               ??PhysicsE??
+              <br />
+              <br />
+          
+
+      </div>
+
+
+  </section>
+
+
+
+
+
+    </section>
+
+    
+
+    <footer>
+
+      <div class="container row div-center">
+        <div class="col-sm-4 col-xs-12 center-xs">
+
+          <h4>CONTRIBUTE DATA</h4>
+<p>If you're interested in contributing data please contact the Carbon Group.</p>
+<div>
+    <a href="https://curtincarbongroup.org" class="button">Curtin Carbon Group</a>
+</div>
+
+        </div>
+        <div class="col-sm-4 col-xs-12 center-xs">
+
+          <h4>RESOURCES</h4>
+<ul class="custom-list">
+<li>
+    <a href="http://lammps.sandia.gov/" class="button">LAMMPS</a>
+</li>
+<li>
+    <a href="https://openkim.org/" class="button"> Open KIM </a>
+</li>
+<li>
+    <a href="http://www.ctcms.nist.gov/potentials/" class="button"> NIST - Interatomic Potentials Repository Project </a>
+</li>
+</ul>
+
+<style>
+.custom-list {
+    list-style:none; 
+    padding:0px;
+}
+.custom-list li {
+    margin-bottom: 15px;
+}
+</style>
+
+        </div>
+        <div class="col-sm-4 col-xs-12 center-xs">
+
+          <h4>ABOUT</h4>
+<p>
+    We are the <a href="https://curtincarbongroup.org" style="color:white">Carbon Research Group</a> based at Curtin University, Australia.
+    <br>
+    <br>
+    If you have any feedback or if you'd just like to contact us, feel welcome to do so using the link below.
+</p>
+<div>
+    <a href="https://curtincarbongroup.org" class="button">Contact Us</a>
+</div>
+<img style="width: 70%; margin-top: 20px;" src="img/Curtin_Logo.png">
+<p style="font-size:12px;opacity:.8;margin-top:16px">This site is a static restoration of carbonpotentials.org, rebuilt in December 2026 from the Internet Archive after the original server was lost. GAP, REBO2-S and mTersoff/Nordlund are left out for now because their structure files have not been recovered.</p>
+          
+        </div>
+      </div>
+
+    </footer>
+
+
+
+
+
+
+
+  </body>
+
+</html>

@@ -1,0 +1,1048 @@
+<!doctype html>
+<html>
+  <head>
+
+    <title> Potentials - Interatomic Models of Carbon </title>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script>
+        window.Laravel = {"csrfToken":""}    </script>
+
+
+    <link rel="stylesheet" type="text/css" href="css/all.css">
+    
+
+  </head>
+  <body>
+
+
+    <header>
+
+      <span class="nav container">
+
+        <a href="index.html" class="nav">
+          <img src="img/logo.png" height="100%" />
+          <span class="heading">
+            <h1>Carbon Potentials</h1>
+          </span>
+        </a>
+
+        <span class="spacer"></span>
+        <span class="menu">
+          <a href="compare.html">Compare</a>
+          <a href="potentials.html">Potentials</a>
+          <a href="methodology.html">Methodology</a>
+        </span>
+
+      </span>
+
+      
+    </header>
+
+
+    <section id="app" class="content-wrapper">
+
+      
+
+  <section class="row container div-center">
+      <div class="col-sm-12">
+
+                <div class="family">
+
+          <h4 style="font-weight: bold;"> Tersoff - (Tersoff)  </h3>
+          <p>
+            The simplest and fastest carbon potential. Based on a bond-order treatment, it modifies the strength of the bonds according to the number of neighbors. The cutoff function is arbitrarily chosen to have a cosine form, and in its original form terminates at 2.1 &Aring;. There is no dihedral term or long-range van der Waals interaction.
+          </p>
+          <table class="potential_table">
+
+            <tr style="border: 1px solid black;">
+              <th>Name of potential</th>
+              <th>Year</th>
+              <th>Main characteristic</th>
+              <th style="text-align: center">Builds on</th>
+              <th style="text-align: center">Other Species</th>
+              <th style="text-align: center">LAMMPS</th>
+              <th>Data</th>
+              <th>Ref.</th>
+            </tr>
+
+
+            
+            <tr class='clickable-row' data-id='1'>
+              <td>Tersoff</td>
+              <td>1988</td>
+              <td>Reparametrization for carbon</td>
+              <td style="text-align: center">Si Tersoff</td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center">
+                                  yes
+                                                </td>
+              <td>
+                                  <i class="data fa fa-circle" style="margin-left: 10px; cursor: pointer;" @click="comparePotential(1)"></i>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1103/PhysRevLett.61.2879"><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+            <tr class='clickable-row' data-id='2'>
+              <td>Tersoff</td>
+              <td>1989</td>
+              <td>Generalization to multicomponent systems</td>
+              <td style="text-align: center">Si Tersoff</td>
+              <td style="text-align: center">Si</td>
+              <td style="text-align: center">
+                                  yes
+                                                </td>
+              <td>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1103/PhysRevB.39.5566"><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+            <tr class='clickable-row' data-id='3'>
+              <td>Tersoff</td>
+              <td>1990</td>
+              <td>Reparametrization to treat C defects in Si</td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center">Si</td>
+              <td style="text-align: center">
+                                  yes
+                                                </td>
+              <td>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1103/PhysRevLett.64.1757"><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+            <tr class='clickable-row' data-id='4'>
+              <td>Tersoff</td>
+              <td>1994</td>
+              <td>Minor change in parameters</td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center">Si</td>
+              <td style="text-align: center">
+                                  yes
+                                                </td>
+              <td>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1103/PhysRevB.49.16349"><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+            <tr class='clickable-row' data-id='5'>
+              <td>Tersoff</td>
+              <td>1995</td>
+              <td>Variable cutoff rescaled with system volume</td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center">Si</td>
+              <td style="text-align: center">
+                                  no
+                              </td>
+              <td>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1103/PhysRevB.52.15150"><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+            <tr class='clickable-row' data-id='6'>
+              <td>Nordlund</td>
+              <td>1996</td>
+              <td>Adds van der Waals and uses larger cutoff</td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center">
+                                  no
+                              </td>
+              <td>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1103/PhysRevLett.77.699"><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+            <tr class='clickable-row' data-id='7'>
+              <td>Tersoff</td>
+              <td>1998</td>
+              <td>Adds nitrogen and boron.</td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center">Si/B/N</td>
+              <td style="text-align: center">
+                                  no
+                              </td>
+              <td>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1103/PhysRevB.58.8323"><i class="fa fa-book ref"></i></a>
+                                  <a href="http://dx.doi.org/10.1143/JJAP.39.L48"><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+            <tr class='clickable-row' data-id='8'>
+              <td>Extended Tersoff</td>
+              <td>2005</td>
+              <td>Extended cutoff</td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center">
+                                  no
+                              </td>
+              <td>
+                                  <i class="data fa fa-circle" style="margin-left: 10px; cursor: pointer;" @click="comparePotential(8)"></i>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1016/j.carbon.2005.01.002"><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+          </table>
+
+        </div>
+                <div class="family">
+
+          <h4 style="font-weight: bold;"> REBO - (Reactive Empirical Bond Order)  </h3>
+          <p>
+            
+          </p>
+          <table class="potential_table">
+
+            <tr style="border: 1px solid black;">
+              <th>Name of potential</th>
+              <th>Year</th>
+              <th>Main characteristic</th>
+              <th style="text-align: center">Builds on</th>
+              <th style="text-align: center">Other Species</th>
+              <th style="text-align: center">LAMMPS</th>
+              <th>Data</th>
+              <th>Ref.</th>
+            </tr>
+
+
+            
+            <tr class='clickable-row' data-id='9'>
+              <td>REBO</td>
+              <td>1990</td>
+              <td>Adds hydrogen. Treats carbon radicals.</td>
+              <td style="text-align: center">Tersoff</td>
+              <td style="text-align: center">H</td>
+              <td style="text-align: center">
+                                  no
+                              </td>
+              <td>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1103/PhysRevB.42.9458"><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+            <tr class='clickable-row' data-id='13'>
+              <td>AIREBO</td>
+              <td>2000</td>
+              <td>Adds van der Waals (Lennard-Jones)</td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center">H</td>
+              <td style="text-align: center">
+                                  yes
+                                                </td>
+              <td>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1063/1.481208"><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+            <tr class='clickable-row' data-id='12'>
+              <td>REBO-II</td>
+              <td>2002</td>
+              <td>Adds dihedral. New short-range treatment.</td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center">H</td>
+              <td style="text-align: center">
+                                  yes
+                                                </td>
+              <td>
+                                  <i class="data fa fa-circle" style="margin-left: 10px; cursor: pointer;" @click="comparePotential(12)"></i>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1088/0953-8984/14/4/312"><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+            <tr class='clickable-row' data-id='14'>
+              <td>AIREBO-II</td>
+              <td>2002</td>
+              <td>Minor change in two parameters</td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center">H</td>
+              <td style="text-align: center">
+                                  no
+                              </td>
+              <td>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1063/1.1601216"><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+            <tr class='clickable-row' data-id='15'>
+              <td>REBO-CHO</td>
+              <td>2004</td>
+              <td>Adds oxygen</td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center">H/O</td>
+              <td style="text-align: center">
+                                  no
+                              </td>
+              <td>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1088/0953-8984/16/41/008"><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+            <tr class='clickable-row' data-id='16'>
+              <td>AIREBO</td>
+              <td>2008</td>
+              <td>Environment-dependent van der Waals</td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center">H</td>
+              <td style="text-align: center">
+                                  no
+                              </td>
+              <td>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1002/jcc.20817"><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+            <tr class='clickable-row' data-id='17'>
+              <td>Pastewka</td>
+              <td>2008</td>
+              <td>Environment-dependent screening function</td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center">H</td>
+              <td style="text-align: center">
+                                  no
+                              </td>
+              <td>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1103/PhysRevB.78.161402"><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+            <tr class='clickable-row' data-id='18'>
+              <td>qAIREBO</td>
+              <td>2012</td>
+              <td>Adds oxygen and charge equilibration</td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center">H/O</td>
+              <td style="text-align: center">
+                                  no
+                              </td>
+              <td>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1063/1.4704800."><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+            <tr class='clickable-row' data-id='19'>
+              <td>SED-REBO</td>
+              <td>2013</td>
+              <td>Environment-dependent screening function</td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center">
+                                  yes
+                  
+                    <Modal v-cloak>
+
+                      <i slot="button" class="fa fa-info-circle"></i>
+
+                      <h4 class="modal-title">SED-REBO</h4>
+
+                      The SED-REBO and SED-REBO-S modules implemented in LAMMPS can be obtained from the authors by sending a request to oleynik@usf.edu
+
+                    </Modal>
+
+                                                </td>
+              <td>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1103/PhysRevB.88.064101"><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+            <tr class='clickable-row' data-id='20'>
+              <td>AIREBO-M</td>
+              <td>2015</td>
+              <td>Replaces Lennard-Jones with Morse</td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center">H</td>
+              <td style="text-align: center">
+                                  yes
+                                                </td>
+              <td>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1063/1.4905549"><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+          </table>
+
+        </div>
+                <div class="family">
+
+          <h4 style="font-weight: bold;"> ABOP - (Analytic Bond-Order Potential)  </h3>
+          <p>
+            
+          </p>
+          <table class="potential_table">
+
+            <tr style="border: 1px solid black;">
+              <th>Name of potential</th>
+              <th>Year</th>
+              <th>Main characteristic</th>
+              <th style="text-align: center">Builds on</th>
+              <th style="text-align: center">Other Species</th>
+              <th style="text-align: center">LAMMPS</th>
+              <th>Data</th>
+              <th>Ref.</th>
+            </tr>
+
+
+            
+            <tr class='clickable-row' data-id='21'>
+              <td>Pettifor</td>
+              <td>1999</td>
+              <td>Analytic approximation of tight-binding</td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center">H</td>
+              <td style="text-align: center">
+                                  no
+                              </td>
+              <td>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1103/PhysRevB.59.8487 "><i class="fa fa-book ref"></i></a>
+                                  <a href=" http://dx.doi.org/10.1103/PhysRevB.59.8500"><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+            <tr class='clickable-row' data-id='23'>
+              <td>Mrovec</td>
+              <td>2007</td>
+              <td>Improved &#963; bond term</td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center">H</td>
+              <td style="text-align: center">
+                                  no
+                              </td>
+              <td>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1016/j.pmatsci.2006.10.012"><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+            <tr class='clickable-row' data-id='24'>
+              <td>Zhou</td>
+              <td>2015</td>
+              <td>Reparametrization for pure carbon</td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center">
+                                  yes
+                                                </td>
+              <td>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1002/jcc.23949"><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+          </table>
+
+        </div>
+                <div class="family">
+
+          <h4 style="font-weight: bold;"> EDIP - (Environment-Dependant Interaction Potential)  </h3>
+          <p>
+            
+          </p>
+          <table class="potential_table">
+
+            <tr style="border: 1px solid black;">
+              <th>Name of potential</th>
+              <th>Year</th>
+              <th>Main characteristic</th>
+              <th style="text-align: center">Builds on</th>
+              <th style="text-align: center">Other Species</th>
+              <th style="text-align: center">LAMMPS</th>
+              <th>Data</th>
+              <th>Ref.</th>
+            </tr>
+
+
+            
+            <tr class='clickable-row' data-id='25'>
+              <td>EDIP</td>
+              <td>2000</td>
+              <td>Long-range &pi;-repulsion. Dihedral terms.</td>
+              <td style="text-align: center">Si EDIP</td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center">
+                                  yes
+                  
+                    <Modal v-cloak>
+
+                      <i slot="button" class="fa fa-info-circle"></i>
+
+                      <h4 class="modal-title">EDIP</h4>
+
+                      This is some extra info, it can also contain links: <a href="http://google.com">LINK!</a> 
+
+                    </Modal>
+
+                                                </td>
+              <td>
+                                  <i class="data fa fa-circle" style="margin-left: 10px; cursor: pointer;" @click="comparePotential(25)"></i>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1103/PhysRevB.63.035401"><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+          </table>
+
+        </div>
+                <div class="family">
+
+          <h4 style="font-weight: bold;"> ReaxFF - (Reactive Force Field)  </h3>
+          <p>
+            
+          </p>
+          <table class="potential_table">
+
+            <tr style="border: 1px solid black;">
+              <th>Name of potential</th>
+              <th>Year</th>
+              <th>Main characteristic</th>
+              <th style="text-align: center">Builds on</th>
+              <th style="text-align: center">Other Species</th>
+              <th style="text-align: center">LAMMPS</th>
+              <th>Data</th>
+              <th>Ref.</th>
+            </tr>
+
+
+            
+            <tr class='clickable-row' data-id='26'>
+              <td>ReaxFF</td>
+              <td>2001</td>
+              <td>Flexible and general functional form</td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center">H</td>
+              <td style="text-align: center">
+                                  no
+                              </td>
+              <td>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1021/jp004368u"><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+            <tr class='clickable-row' data-id='28'>
+              <td>ReaxFF<sub>CHO</sub></td>
+              <td>2008</td>
+              <td>Adds oxygen</td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center">H/O</td>
+              <td style="text-align: center">
+                                  yes
+                                                </td>
+              <td>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1021/jp709896w"><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+            <tr class='clickable-row' data-id='29'>
+              <td>ReaxFF-lg</td>
+              <td>2011</td>
+              <td>Adds low gradient London dispersion</td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center">H/O/N</td>
+              <td style="text-align: center">
+                                  no
+                              </td>
+              <td>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1021/jp201599t"><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+            <tr class='clickable-row' data-id='30'>
+              <td>ReaxFF<sub>C2013</sub> </td>
+              <td>2015</td>
+              <td>Reparametrization for solid carbon</td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center">H/O</td>
+              <td style="text-align: center">
+                                  yes
+                                                </td>
+              <td>
+                                  <i class="data fa fa-circle" style="margin-left: 10px; cursor: pointer;" @click="comparePotential(30)"></i>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1021/jp510274e"><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+          </table>
+
+        </div>
+                <div class="family">
+
+          <h4 style="font-weight: bold;"> LCBOP - (Long-range Carbon Bond Order Potential)  </h3>
+          <p>
+            
+          </p>
+          <table class="potential_table">
+
+            <tr style="border: 1px solid black;">
+              <th>Name of potential</th>
+              <th>Year</th>
+              <th>Main characteristic</th>
+              <th style="text-align: center">Builds on</th>
+              <th style="text-align: center">Other Species</th>
+              <th style="text-align: center">LAMMPS</th>
+              <th>Data</th>
+              <th>Ref.</th>
+            </tr>
+
+
+            
+            <tr class='clickable-row' data-id='31'>
+              <td>LCBOP-I</td>
+              <td>2003</td>
+              <td>Simultaneous bond-order & long-range fit</td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center">
+                                  yes
+                                                </td>
+              <td>
+                                  <i class="data fa fa-circle" style="margin-left: 10px; cursor: pointer;" @click="comparePotential(31)"></i>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1103/PhysRevB.68.024107"><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+            <tr class='clickable-row' data-id='32'>
+              <td>LCBOP-I+</td>
+              <td>2004</td>
+              <td>Adds torsional term</td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center">
+                                  no
+                              </td>
+              <td>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1103/PhysRevB.69.100101"><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+            <tr class='clickable-row' data-id='33'>
+              <td>LCBOP-II</td>
+              <td>2005</td>
+              <td>Improved bond dissociation energetics</td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center">
+                                  no
+                              </td>
+              <td>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1103/PhysRevB.72.214102"><i class="fa fa-book ref"></i></a>
+                                  <a href="http://dx.doi.org/10.1103/PhysRevB.72.214103"><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+          </table>
+
+        </div>
+                <div class="family">
+
+          <h4 style="font-weight: bold;"> MEAM - (Modified Embedded Atom Method)  </h3>
+          <p>
+            
+          </p>
+          <table class="potential_table">
+
+            <tr style="border: 1px solid black;">
+              <th>Name of potential</th>
+              <th>Year</th>
+              <th>Main characteristic</th>
+              <th style="text-align: center">Builds on</th>
+              <th style="text-align: center">Other Species</th>
+              <th style="text-align: center">LAMMPS</th>
+              <th>Data</th>
+              <th>Ref.</th>
+            </tr>
+
+
+            
+            <tr class='clickable-row' data-id='34'>
+              <td>Lee/Lee</td>
+              <td>2005</td>
+              <td>Reparametrized for C. Long-range term.</td>
+              <td style="text-align: center">MEAM</td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center">
+                                  no
+                              </td>
+              <td>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1016/j.calphad.2005.02.003"><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+            <tr class='clickable-row' data-id='35'>
+              <td>Uddin</td>
+              <td>2010</td>
+              <td>Developed for Ni catalysis of nanotubes.</td>
+              <td style="text-align: center">MEAM</td>
+              <td style="text-align: center">Ni</td>
+              <td style="text-align: center">
+                                  no
+                              </td>
+              <td>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1103/PhysRevB.81.104103"><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+          </table>
+
+        </div>
+                <div class="family">
+
+          <h4 style="font-weight: bold;"> COMB - (Charge Optimised Many Body)  </h3>
+          <p>
+            
+          </p>
+          <table class="potential_table">
+
+            <tr style="border: 1px solid black;">
+              <th>Name of potential</th>
+              <th>Year</th>
+              <th>Main characteristic</th>
+              <th style="text-align: center">Builds on</th>
+              <th style="text-align: center">Other Species</th>
+              <th style="text-align: center">LAMMPS</th>
+              <th>Data</th>
+              <th>Ref.</th>
+            </tr>
+
+
+            
+            <tr class='clickable-row' data-id='36'>
+              <td>COMB3</td>
+              <td>2013</td>
+              <td>Charge dependent short-range interactions</td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center">H/O/N</td>
+              <td style="text-align: center">
+                                  no
+                              </td>
+              <td>
+                                  <i class="data fa fa-adjust" style="margin-left: 10px; cursor: pointer;" @click="comparePotential(36)"></i>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1016/j.mser.2013.07.001"><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+          </table>
+
+        </div>
+                <div class="family">
+
+          <h4 style="font-weight: bold;"> Other - (Other)  </h3>
+          <p>
+            
+          </p>
+          <table class="potential_table">
+
+            <tr style="border: 1px solid black;">
+              <th>Name of potential</th>
+              <th>Year</th>
+              <th>Main characteristic</th>
+              <th style="text-align: center">Builds on</th>
+              <th style="text-align: center">Other Species</th>
+              <th style="text-align: center">LAMMPS</th>
+              <th>Data</th>
+              <th>Ref.</th>
+            </tr>
+
+
+            
+            <tr class='clickable-row' data-id='37'>
+              <td>Heggie</td>
+              <td>1991</td>
+              <td>Wigner-Seitz treatment of local bonding</td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center">
+                                  no
+                              </td>
+              <td>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1088/0953-8984/3/18/002"><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+            <tr class='clickable-row' data-id='38'>
+              <td>Andribet</td>
+              <td>1996</td>
+              <td>Simpler functional form. More effcient.</td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center">
+                                  no
+                              </td>
+              <td>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1016/0168-583X(96)01527-3"><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+            <tr class='clickable-row' data-id='39'>
+              <td>Broughton</td>
+              <td>1999</td>
+              <td>Valence bond treatment. No angular terms.</td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center">
+                                  no
+                              </td>
+              <td>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1103/PhysRevB.59.9259"><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+            <tr class='clickable-row' data-id='40'>
+              <td>Erhart/Albe</td>
+              <td>2005</td>
+              <td>Hybrid Tersoff/REBO. Reparametrization.</td>
+              <td style="text-align: center">Tersoff/REBO</td>
+              <td style="text-align: center">Si</td>
+              <td style="text-align: center">
+                                  yes
+                                                </td>
+              <td>
+                                  <i class="data fa fa-circle" style="margin-left: 10px; cursor: pointer;" @click="comparePotential(40)"></i>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1103/PhysRevB.71.035211"><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+            <tr class='clickable-row' data-id='41'>
+              <td>Vashishta</td>
+              <td>2007</td>
+              <td>Covalent & ionic. Dipoles. Van der Waals.</td>
+              <td style="text-align: center">Si SW</td>
+              <td style="text-align: center">Si</td>
+              <td style="text-align: center">
+                                  yes
+                                                </td>
+              <td>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1063/1.2724570"><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+            <tr class='clickable-row' data-id='42'>
+              <td>RSS</td>
+              <td>2008</td>
+              <td>Short-range interactions. No sp<sup>3</sup> bonds.</td>
+              <td style="text-align: center">RSS</td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center">
+                                  no
+                              </td>
+              <td>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1063/1.2943645"><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+            <tr class='clickable-row' data-id='43'>
+              <td>Kumagai</td>
+              <td>2009</td>
+              <td>Screening function and dihedral term.</td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center"></td>
+              <td style="text-align: center">
+                                  no
+                              </td>
+              <td>
+                              </td>
+              <td>
+                                                  <a href="http://dx.doi.org/10.1063/1.3086631"><i class="fa fa-book ref"></i></a>
+                                              </td>
+            </tr>
+
+            
+          </table>
+
+        </div>
+        
+
+
+        <br />
+        <br />
+
+
+      </div>
+  </section>
+
+
+
+
+
+
+    </section>
+
+     <script type="text/javascript" src="js/app.js"></script> 
+
+    <footer>
+
+      <div class="container row div-center">
+        <div class="col-sm-4 col-xs-12 center-xs">
+
+          <h4>CONTRIBUTE DATA</h4>
+<p>If you're interested in contributing data please contact the Carbon Group.</p>
+<div>
+    <a href="https://curtincarbongroup.org" class="button">Curtin Carbon Group</a>
+</div>
+
+        </div>
+        <div class="col-sm-4 col-xs-12 center-xs">
+
+          <h4>RESOURCES</h4>
+<ul class="custom-list">
+<li>
+    <a href="http://lammps.sandia.gov/" class="button">LAMMPS</a>
+</li>
+<li>
+    <a href="https://openkim.org/" class="button"> Open KIM </a>
+</li>
+<li>
+    <a href="http://www.ctcms.nist.gov/potentials/" class="button"> NIST - Interatomic Potentials Repository Project </a>
+</li>
+</ul>
+
+<style>
+.custom-list {
+    list-style:none; 
+    padding:0px;
+}
+.custom-list li {
+    margin-bottom: 15px;
+}
+</style>
+
+        </div>
+        <div class="col-sm-4 col-xs-12 center-xs">
+
+          <h4>ABOUT</h4>
+<p>
+    We are the <a href="https://curtincarbongroup.org" style="color:white">Carbon Research Group</a> based at Curtin University, Australia.
+    <br>
+    <br>
+    If you have any feedback or if you'd just like to contact us, feel welcome to do so using the link below.
+</p>
+<div>
+    <a href="https://curtincarbongroup.org" class="button">Contact Us</a>
+</div>
+<img style="width: 70%; margin-top: 20px;" src="img/Curtin_Logo.png">
+<p style="font-size:12px;opacity:.8;margin-top:16px">This site is a static restoration of carbonpotentials.org, rebuilt in December 2026 from the Internet Archive after the original server was lost. GAP, REBO2-S and mTersoff/Nordlund are left out for now because their structure files have not been recovered.</p>
+          
+        </div>
+      </div>
+
+    </footer>
+
+
+
+
+
+
+
+  </body>
+
+</html>
